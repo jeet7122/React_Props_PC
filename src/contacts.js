@@ -2,7 +2,7 @@ const contacts = [
   {
     name: "Beyonce",
     imgURL:
-      "https://blackhistorywall.files.wordpress.com/2010/02/picture-device-independent-bitmap-119.jpg",
+      "https://blackhistorywall.files.wordpress.com/2010/02/picture-device-independent-bitmap-1129.jpg",
     phone: "+123 456 7869",
     email: "b@beyonce.com",
   },
