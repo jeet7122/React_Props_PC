@@ -2,7 +2,7 @@ import React from "react";
 
 function Card(props) {
   return (
-    <div className="card">
+    <div className="card bg-red-300/60">
       <div className="top">
         <h2 className="name">{props.name}</h2>
         <img src={props.img} alt="avatar_img" className="circle-img" />
